@@ -1,1 +1,1 @@
-content from feature A 
+final resolved content 
